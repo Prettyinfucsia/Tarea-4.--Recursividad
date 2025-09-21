@@ -1,7 +1,4 @@
-# pila.py
 class Pila:
-    """Implementación de una pila con métodos básicos y eliminar elemento medio."""
-
     def __init__(self):
         self.items = []
 
@@ -20,7 +17,6 @@ class Pila:
         return self.items
 
     def eliminar_medio(self):
-        """Elimina el elemento en la posición media de la pila."""
         if self.esta_vacia():
             return None
         medio = len(self.items) // 2

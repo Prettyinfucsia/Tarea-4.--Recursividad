@@ -1,5 +1,3 @@
-# menu.py
-
 from suma import suma_lista
 from contar import contar_digitos
 from pila import Pila
